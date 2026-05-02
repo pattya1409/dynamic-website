@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Detail | Minimal E-Shop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="topbar">
+            <div class="brand">
+                <a href="index.html" class="logo">E-Shop</a>
+            </div>
+            <form class="nav-search" action="index.html" method="get">
+                <input name="q" type="search" placeholder="Search products" aria-label="Search products">
+            </form>
+            <div class="nav-actions">
+                <a class="nav-icon" href="cart.html" aria-label="Cart">
+                    <span class="icon material-icons-outlined">shopping_cart</span>
+                    <span class="badge cart-badge">0</span>
+                </a>
+                <button class="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </header>
+
+        <main class="detail-page container">
+            <section class="product-detail-shell">
+                <div class="detail-gallery card soft">
+                    <div class="carousel">
+                        <button class="carousel-button prev" aria-label="Previous image">‹</button>
+                        <div class="carousel-frame">
+                            <img class="carousel-image" src="" alt="Product image">
+                        </div>
+                        <button class="carousel-button next" aria-label="Next image">›</button>
+                    </div>
+                    <div class="thumbnail-row" aria-label="Image thumbnails"></div>
+                </div>
+
+                <div class="detail-info card soft">
+                    <div class="detail-meta">
+                        <p class="detail-category"></p>
+                        <h1 class="detail-title"></h1>
+                        <p class="detail-description"></p>
+                    </div>
+                    <div class="detail-stats">
+                        <div class="price-group">
+                            <span class="price"></span>
+                            <span class="discount"></span>
+                        </div>
+                        <div class="rating-stock">
+                            <span class="rating"></span>
+                            <span class="stock"></span>
+                        </div>
+                    </div>
+                    <div class="detail-actions">
+                        <button class="btn btn-primary add-cart">Add to Cart</button>
+                        <button class="btn btn-secondary wishlist-btn">Add to Wishlist</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <div class="loader-overlay hidden" aria-hidden="true">
+            <div class="loader"></div>
+        </div>
+    </div>
+
+    <script src="js/cart.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
